@@ -336,8 +336,11 @@ body {
 .imagem-projeto {
     display: block;
     width: 100%;
+    max-width: 500px;
+    height: auto;
     aspect-ratio: 16 / 9;
-    object-fit: cover;
+    object-fit: contain;
+    margin: 0 auto;
     border-bottom: 1px solid #29324b;
 }
 
