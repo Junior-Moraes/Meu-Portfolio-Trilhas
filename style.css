@@ -180,7 +180,7 @@ body {
 
 /* 8. Cartão do projeto */
 .cartao-projeto {
-    max-width: 650px;
+ max-width: 500px;
     padding: 24px;
     border: 1px solid #29324b;
     border-radius: 16px;
@@ -337,12 +337,13 @@ body {
 .imagem-projeto {
     display: block;
     width: 100%;
-    max-width: 500px;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
+    height: 250px;
+ object-fit: contain;
+background-color: #151515;
     margin: 0 auto;
     border-bottom: 1px solid #29324b;
+    border: 1px solid #29324b;
+    border-radius: 10px;
 }
 
 .conteudo-projeto {
@@ -460,6 +461,7 @@ body {
 .cartao-projeto {
     background-color: #202020;
     border-color: #363636;
+    margin-bottom: 30px;
 }
 
 .botoes .botao {
